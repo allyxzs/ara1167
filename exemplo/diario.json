@@ -1,0 +1,67 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-11",
+      "fatigue": 6,
+      "mood": 5,
+      "sleep": 6.0,
+      "symptoms": 1,
+      "tasks_done": 5,
+      "tasks_total": 7
+    },
+    {
+      "date": "2026-12-12",
+      "fatigue": 6,
+      "mood": 6,
+      "sleep": 6.0,
+      "symptoms": 1,
+      "tasks_done": 7,
+      "tasks_total": 8
+    },
+    {
+      "date": "2026-12-13",
+      "fatigue": 8,
+      "mood": 4,
+      "sleep": 5.0,
+      "symptoms": 2,
+      "tasks_done": 5,
+      "tasks_total": 9
+    },
+    {
+      "date": "2026-12-14",
+      "fatigue": 9,
+      "mood": 3,
+      "sleep": 4.5,
+      "symptoms": 3,
+      "tasks_done": 4,
+      "tasks_total": 9
+    },
+    {
+      "date": "2026-12-15",
+      "fatigue": 6,
+      "mood": 5,
+      "sleep": 6.5,
+      "symptoms": 1,
+      "tasks_done": 6,
+      "tasks_total": 8
+    },
+    {
+      "date": "2026-12-16",
+      "fatigue": 5,
+      "mood": 6,
+      "sleep": 7.0,
+      "symptoms": 1,
+      "tasks_done": 7,
+      "tasks_total": 8
+    },
+    {
+      "date": "2026-12-17",
+      "fatigue": 4,
+      "mood": 7,
+      "sleep": 7.5,
+      "symptoms": 0,
+      "tasks_done": 8,
+      "tasks_total": 8
+    }
+  ]
+}
