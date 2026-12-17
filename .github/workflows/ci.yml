@@ -1,0 +1,16 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests, demo and chart
+        run: |
+          cargo test
+          cargo build --release
+          chmod +x bin/ara1167
+          ./bin/ara1167 demo
+          ./bin/ara1167 summarize exemplo/diario.json
+          ./bin/ara1167 grafico /tmp/ara1167-grafico.svg
+          diff assets/grafico.svg /tmp/ara1167-grafico.svg
